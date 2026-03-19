@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pollos Asados El Fuego</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-yellow-50 font-sans">
+
+  <!-- Header -->
+  <header class="bg-red-600 text-white p-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">Pollos Asados El Fuego</h1>
+    <nav class="space-x-4">
+      <a href="#menu" class="hover:underline">Menú</a>
+      <a href="#nosotros" class="hover:underline">Nosotros</a>
+      <a href="#contacto" class="hover:underline">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-yellow-100 text-center py-16 px-6">
+    <h2 class="text-4xl font-bold mb-4 text-red-700">¡El sabor que enciende tus sentidos!</h2>
+    <p class="text-xl mb-6">Pollos asados al carbón, jugosos y con el sazón de la casa.</p>
+    <a href="#menu" class="bg-red-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition">
+      Ver menú
+    </a>
+  </section>
+
+  <!-- Sección Menú -->
+  <section id="menu" class="bg-white py-16 px-6">
+    <h2 class="text-3xl font-bold text-center text-red-700 mb-10">Nuestro Menú</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <!-- Producto 1 -->
+      <div class="bg-yellow-100 rounded-xl shadow-lg overflow-hidden">
+        <img src="https://via.placeholder.com/400x250?text=Pollo+Asado" alt="Pollo Asado" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-red-700">Pollo Asado Entero</h3>
+          <p class="text-gray-700 mb-2">Acompañado de papas, salsa y tortillas.</p>
+          <p class="text-lg font-bold text-red-600">$180 MXN</p>
+        </div>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="bg-yellow-100 rounded-xl shadow-lg overflow-hidden">
+        <img src="https://via.placeholder.com/400x250?text=Combo+Familiar" alt="Combo Familiar" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-red-700">Combo Familiar</h3>
+          <p class="text-gray-700 mb-2">2 pollos, 2 porciones de papas, tortillas, salsa y refresco 2L.</p>
+          <p class="text-lg font-bold text-red-600">$350 MXN</p>
+        </div>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="bg-yellow-100 rounded-xl shadow-lg overflow-hidden">
+        <img src="https://via.placeholder.com/400x250?text=Medio+Pollo" alt="Medio Pollo" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-red-700">Medio Pollo</h3>
+          <p class="text-gray-700 mb-2">Con guarnición al gusto y salsa casera.</p>
+          <p class="text-lg font-bold text-red-600">$100 MXN</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros" class="bg-yellow-50 py-16 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-red-700 mb-6">¿Quiénes somos?</h2>
+      <p class="text-lg text-gray-800 mb-4">
+        En <strong>Pollos Asados El Fuego</strong> llevamos más de 10 años ofreciendo pollos jugosos, asados al carbón con el toque secreto de la casa. 
+      </p>
+      <p class="text-lg text-gray-800 mb-4">
+        Somos un negocio familiar que cree en la calidad, el sazón casero y el servicio cálido. Usamos ingredientes frescos y locales, y nuestros clientes lo notan en cada bocado.
+      </p>
+      <p class="text-lg text-gray-800">
+        ¡Gracias por ser parte de nuestra historia! Siempre hay un pollo listo para ti.
+      </p>
+    </div>
+  </section>
+
+  <section id="contacto" class="py-16 bg-yellow-100 text-center">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-6">Contáctanos</h2>
+    <p class="text-gray-700 mb-6">¿Tienes dudas? ¡Escríbenos por WhatsApp!</p>
+    <a href="https://wa.me/5218131383721" target="_blank"
+       class="inline-block bg-green-500 text-white px-6 py-3 rounded-full text-lg hover:bg-green-600 transition">
+      Enviar mensaje por WhatsApp
+    </a>
+  </div>
+</section>
+
+<section id="ubicacion" class="py-16 bg-white text-center">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-6">¿Dónde estamos?</h2>
+    <p class="text-gray-700 mb-6">Encuéntranos en Monterrey, NL</p>
+    <div class="w-full h-64">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!..." 
+        width="100%" height="100%" style="border:0;" 
+        allowfullscreen="" loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Botón de WhatsApp flotante -->
+<a href="https://wa.me/5218131383721" target="_blank"
+   class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition">
+  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+       viewBox="0 0 24 24" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M16 8c1.38 0 2.5 1.12 2.5 2.5S17.38 13 16 13s-2.5-1.12-2.5-2.5S14.62 8 16 8z" />
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M2 12c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10H2v-2a10 10 0 010-16z" />
+  </svg>
+</a>
+
+</body>
+</html>
